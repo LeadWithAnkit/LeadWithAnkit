@@ -1,4 +1,8 @@
-# Hey there! 👋 I'm Ankit Kumar Tiwari
+<p align="center">
+  <img src="https://miro.medium.com/v2/resize:fit:1400/1*yw0TnheAGN-LPneDaTlaxw.gif" alt="MasterHead" />
+</p>
+
+<h1 align="center"># Hey there! 👋 I'm Ankit Kumar Tiwari <h1>
 
 <div align="center">
 
